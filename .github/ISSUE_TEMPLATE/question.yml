@@ -1,0 +1,26 @@
+name: 題目或解析勘誤
+description: 回報題幹、圖片、答案或法規疑義
+title: "[題目勘誤] "
+body:
+  - type: markdown
+    attributes:
+      value: 內容會公開，請勿提供個人資料、證件、進度碼或成績單。
+  - type: input
+    id: question
+    attributes:
+      label: 車種與題號
+      placeholder: 例如「汽車筆試第 512 題」或「c-0512」
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 哪裡有疑問？
+      description: 請說明畫面目前顯示的內容與您建議的修正。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 參考資料（選填）
+      description: 可提供公路局題庫檔號、法規條號或政府網站連結。

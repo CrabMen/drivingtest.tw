@@ -1,0 +1,24 @@
+name: 網站問題或使用建議
+description: 回報操作、顯示或練習紀錄問題，或提出建議
+title: "[網站回饋] "
+body:
+  - type: markdown
+    attributes:
+      value: 內容會公開，請勿張貼身分資料、進度碼或含有個人資料的截圖。
+  - type: input
+    id: page
+    attributes:
+      label: 頁面或功能
+      placeholder: 例如「機車模擬考」或「我的學習」
+  - type: textarea
+    id: details
+    attributes:
+      label: 遇到的問題或建議
+      description: 您想完成什麼？做了哪些操作？實際看到什麼結果？
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 裝置與瀏覽器（選填）
+      placeholder: 例如「iPhone，Safari」
